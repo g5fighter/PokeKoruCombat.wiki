@@ -12,5 +12,5 @@ Lo mejor es instalar algunos de los paquetes de la lista que podéis consultar e
 Deberéis:
 * descargar [MPlayer](http://www.mplayerhq.hu/design7/dload.html)
 * descomprimir en una carpeta que no vayáis a borrar
-* modificar las variables de entorno, añadiendo en PATH la carpeta donde esta mxplayer.exe
+* modificar las variables de entorno, añadiendo en PATH la carpeta donde esta mplayer.exe
 * Listo!
