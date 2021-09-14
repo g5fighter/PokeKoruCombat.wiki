@@ -10,7 +10,7 @@ Lo mejor es instalar algunos de los paquetes de la lista que podéis consultar e
 
 ### Para usuarios Windows
 Deberéis:
-* descargar [MPlayer](http://www.mplayerhq.hu/design7/dload.html)
-* descomprimir en una carpeta que no vayáis a borrar
-* modificar las variables de entorno, añadiendo en PATH la carpeta donde esta mplayer.exe
-* Listo!
+* Descargar [MPlayer](http://www.mplayerhq.hu/design7/dload.html)
+* Descomprimir en una carpeta que no vayáis a borrar
+* Modificar las variables de entorno, añadiendo en PATH la carpeta donde esta mplayer.exe
+* ¡Listo!
