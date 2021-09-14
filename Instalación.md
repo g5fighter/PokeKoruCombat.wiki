@@ -5,7 +5,7 @@ El streamer que quiera hacer uso de este servicio deberá tener instalado en su 
 ## Reproducción de audio
 Para reproducir audio hacemos uso de la librería [play-sound](https://github.com/shime/play-sound). Y este depende de algunas librerías para reproducir audio.
 
-### Para dispositivos Linux
+### Para usuarios Linux
 Lo mejor es instalar algunos de los paquetes de la lista que podéis consultar en su github.
 
 ### Para usuarios Windows
