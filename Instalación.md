@@ -1,6 +1,7 @@
 # Que vas a necesitar
 ## Core
 El streamer que quiera hacer uso de este servicio deberá tener instalado en su ordenador [Node.js](https://nodejs.org/)
+Después de tenerlo instalado deberá ejecutar el archivo llamado: "1_descargar_librerias.bat".
 
 ## Reproducción de audio
 Para reproducir audio hacemos uso de la librería [play-sound](https://github.com/shime/play-sound). Y este depende de algunas librerías para reproducir audio.
